@@ -1,0 +1,77 @@
+{
+  "reasons": {
+    "duplicate_key": 1,
+    "invalid_amount": 1,
+    "missing_claim": 1
+  },
+  "audits": [
+    {
+      "batch": "001",
+      "rows": 7,
+      "rejected": 0,
+      "accepted": 7,
+      "claim": {
+        "accepted": "130000.50",
+        "held": "0"
+      },
+      "payment": {
+        "accepted": "65000.25",
+        "held": "0"
+      },
+      "recovery": {
+        "accepted": "10000.00",
+        "held": "0"
+      }
+    },
+    {
+      "batch": "002",
+      "rows": 9,
+      "rejected": 3,
+      "accepted": 6,
+      "claim": {
+        "accepted": "130000.00",
+        "held": "0"
+      },
+      "payment": {
+        "accepted": "85000.00",
+        "held": "60500.00"
+      },
+      "recovery": {
+        "accepted": "15000.00",
+        "held": "0"
+      }
+    }
+  ],
+  "summary": [
+    {
+      "loss_month": "2026-01",
+      "product": "Health",
+      "claims": 1,
+      "incurred": "80000.50",
+      "paid": "40000.25",
+      "recovered": "10000.00",
+      "outstanding": "40000.25",
+      "net_paid": "30000.25"
+    },
+    {
+      "loss_month": "2026-01",
+      "product": "Motor",
+      "claims": 2,
+      "incurred": "60000.00",
+      "paid": "50000.00",
+      "recovered": "0.00",
+      "outstanding": "10000.00",
+      "net_paid": "50000.00"
+    },
+    {
+      "loss_month": "2026-02",
+      "product": "Motor Plus",
+      "claims": 1,
+      "incurred": "120000.00",
+      "paid": "60000.00",
+      "recovered": "15000.00",
+      "outstanding": "60000.00",
+      "net_paid": "45000.00"
+    }
+  ]
+}

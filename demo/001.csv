@@ -1,0 +1,8 @@
+kind,event_id,reference,event_date,amount,product
+policy,P1,,2026-01-01,,Motor
+policy,P2,,2026-01-01,,Health
+claim,C1,P1,2026-01-12,50000.00,
+claim,C2,P2,2026-01-19,80000.50,
+payment,T1,C1,2026-01-14,25000.00,
+payment,T2,C2,2026-01-21,40000.25,
+recovery,R1,C2,2026-01-25,10000.00,

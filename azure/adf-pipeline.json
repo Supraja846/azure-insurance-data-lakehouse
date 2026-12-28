@@ -1,0 +1,25 @@
+{
+  "name": "InsuranceClose",
+  "properties": {
+    "concurrency": 1,
+    "parameters": {
+      "workspaceRoot": {"type": "String"},
+      "landing": {"type": "String"},
+      "target": {"type": "String"}
+    },
+    "activities": [{
+      "name": "ReconcileClaims",
+      "type": "DatabricksNotebook",
+      "linkedServiceName": {"referenceName": "InsuranceDatabricks", "type": "LinkedServiceReference"},
+      "policy": {"timeout": "0.00:15:00", "retry": 0},
+      "typeProperties": {
+        "notebookPath": {"type":"Expression","value":"@concat(pipeline().parameters.workspaceRoot, '/azure/close_notebook')"},
+        "baseParameters": {
+          "project": {"type":"Expression","value":"@pipeline().parameters.workspaceRoot"},
+          "landing": {"type":"Expression","value":"@pipeline().parameters.landing"},
+          "target": {"type":"Expression","value":"@pipeline().parameters.target"}
+        }
+      }
+    }]
+  }
+}
